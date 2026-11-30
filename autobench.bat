@@ -11,7 +11,7 @@ set "Prime95Path=[PATH HERE]"
 set "CLEANUP_PATH=[PATH HERE]"
 
 :: Temp Monitor Variables 
-set "OHM_DLL_PATH=E:\OpenHardwareMonitor\OpenHardwareMonitorLib.dll"
+set "OHM_DLL_PATH=E:\OpenHardwareMonitor\OpenHardwareMonitorLib.dll" #Change 
 set "THRESHOLD_TEMP=100"
 
 :: Strip any accidental quotes from the DLL path
