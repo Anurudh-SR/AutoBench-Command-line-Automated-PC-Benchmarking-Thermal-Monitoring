@@ -4,11 +4,11 @@ setlocal enabledelayedexpansion
 :: ==========================================
 :: GLOBAL PATH VARIABLES
 :: ==========================================
-set "HWMonitorPath=Q:\002. Bench\hwmonitor_1.58\HWMonitor_x64.exe"
-set "CinebenchPath=Q:\002. Bench\Cinebench2024_win_x86_64\Cinebench.exe"
-set "FurmarkPath=Q:\002. Bench\FurMark_2.8.2.0\FurMark_win64\furmark.exe"
-set "Prime95Path=Q:\002. Bench\NEW prime\prime95.exe"
-set "CLEANUP_PATH=Q:\restarttoBIOS.bat"
+set "HWMonitorPath=[PATH HERE]"
+set "CinebenchPath=[PATH HERE]"
+set "FurmarkPath=[PATH HERE]"
+set "Prime95Path=[PATH HERE]"
+set "CLEANUP_PATH=[PATH HERE]"
 
 :: Temp Monitor Variables 
 set "OHM_DLL_PATH=E:\OpenHardwareMonitor\OpenHardwareMonitorLib.dll"
